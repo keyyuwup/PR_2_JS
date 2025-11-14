@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Практична робота №2</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <h1>Практична робота №2</h1>
+
+    <div class="task-block">
+        <h2>Завдання 1: Годинник з "0"</h2>
+        <p>Годинник, що оновлюється (на основі прикладу) з додаванням "0" до чисел < 10.</p>
+        <input type='text' id='clock' size='10' readonly>
+    </div>
+
+    <div class="task-block">
+        <h2>Завдання 2: Оновлення по кнопці</h2>
+        <p>Час нижче оновиться лише при натисканні на кнопку.</p>
+        <div id="manual-time">--:--:--</div>
+        <button id="update-btn">Оновити час</button>
+    </div>
+
+    <div class="task-block">
+        <h2>Завдання 3: Друкарська машинка</h2>
+        <p>Ефект реалізовано за допомогою <code>setInterval</code>. (Рішення з <code>setTimeout</code> є у коментарях до JS-файлу).</p>
+        <div id="typewriter"></div>
+    </div>
+
+    <div class="task-block">
+        <h2>Завдання 4: Гра-ставка</h2>
+        <p>Натисніть, щоб зробити ставку. Результат буде через 1 секунду.</p>
+        <button id="bet-btn">Зробити ставку</button>
+        <div id="bet-result"></div>
+    </div>
+
+    <script src="scripts.js"></script>
+</body>
+</html>
